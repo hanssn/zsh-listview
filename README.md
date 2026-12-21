@@ -14,6 +14,27 @@ Displays real-time, non-intrusive unique history suggestions below your prompt a
 
 ## Installation
 
+### Quick Install / Update (Recommended)
+
+Installs the latest GitHub release (automatically detects Oh My Zsh or falls back to `~/.zsh/zsh-listview`):
+
+```zsh
+curl -fsSL https://raw.githubusercontent.com/hanssn/zsh-listview/main/install.sh | sh
+```
+
+To update later, run the same command again.
+
+You can also install a specific release tag or pass options:
+
+```zsh
+# Install a specific version
+curl -fsSL https://raw.githubusercontent.com/hanssn/zsh-listview/main/install.sh | sh -s -- --version v0.1.0
+
+# Force Oh My Zsh or manual directory
+curl -fsSL https://raw.githubusercontent.com/hanssn/zsh-listview/main/install.sh | sh -s -- --oh-my-zsh
+curl -fsSL https://raw.githubusercontent.com/hanssn/zsh-listview/main/install.sh | sh -s -- --manual
+```
+
 ### Manual
 
 Clone the repo:
