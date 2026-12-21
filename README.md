@@ -62,8 +62,11 @@ plugins=(... zsh-listview)
 You can customize these variables in your `~/.zshrc` **before** sourcing the plugin:
 
 ```zsh
-# Max suggestions to show (default: 4)
-ZSH_LISTVIEW_MAX_ITEMS=5
+# Max suggestions to show per page (default: 4)
+ZSH_LISTVIEW_PAGE_SIZE=4
+
+# Max history entries to scan (default: 1000)
+ZSH_LISTVIEW_MAX_SEARCH=1000
 
 # Minimum characters before showing suggestions (default: 2)
 ZSH_LISTVIEW_MIN_CHARS=2
@@ -73,14 +76,21 @@ ZSH_LISTVIEW_POINTER="> "
 
 # Indent for non-selected items (default: "  ")
 ZSH_LISTVIEW_INDENT="  "
+
+# Highlight styles (Zsh zle_highlight format)
+ZSH_LISTVIEW_STYLE_ITEM="fg=244"
+ZSH_LISTVIEW_STYLE_SELECTED="fg=cyan,bold"
+ZSH_LISTVIEW_STYLE_MATCH="fg=yellow,bold"
 ```
 
 ## Keybindings
 
 - `↓` (Down Arrow): Cycle forward through suggestions.
 - `↑` (Up Arrow): Cycle backward through suggestions.
-- `Ctrl+C`: Dismiss list and restore original typed text.
+- `Ctrl+C` / `Alt+Space`: Dismiss list and restore original typed text.
 - `Cmd+L` / `Ctrl+L`: Clear screen cleanly without leftover suggestions.
+- `Delete`: Remove the currently selected suggestion from history (when cursor is at end of line).
+- `Shift+Delete` / `Ctrl+Delete` / `Ctrl+X Ctrl+D`: Force-remove the currently selected suggestion from history regardless of cursor position.
 - `Enter`: Execute currently selected suggestion.
 
 ## License
