@@ -1,10 +1,23 @@
+<div align="center">
+
 # zsh-listview
 
 Lightweight, zero-dependency Zsh plugin inspired by PowerShell's PSReadLine `ListView`.
 
+[![Release](https://img.shields.io/github/v/release/hanssn/zsh-listview?include_prereleases&style=flat-square&color=56b6c2)](https://github.com/hanssn/zsh-listview/releases)
+[![Zsh](https://img.shields.io/badge/shell-zsh-89e051?style=flat-square&logo=gnu-bash&logoColor=white)](https://www.zsh.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-none-success?style=flat-square)](#-features)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+
+<br />
+
+![zsh-listview demo](assets/demo.gif)
+
+</div>
+
 Displays real-time, non-intrusive unique history suggestions below your prompt as you type, navigatable using arrow keys.
 
-## Features
+## ✨ Features
 
 - **As-you-type**: Suggestions appear automatically without manual trigger keys.
 - **Deduplicated**: Shows only unique commands from history.
@@ -12,7 +25,7 @@ Displays real-time, non-intrusive unique history suggestions below your prompt a
 - **Clean**: No full-screen takeover, no terminal artifacts, safe multiline handling.
 - **Configurable**: Customize maximum items, pointer symbol, and character threshold.
 
-## Installation
+## 📦 Installation
 
 ### Quick Install / Update (Recommended)
 
@@ -57,7 +70,7 @@ Add `zsh-listview` to your plugins array in `~/.zshrc`:
 plugins=(... zsh-listview)
 ```
 
-## Configuration
+## ⚙️ Configuration
 
 You can customize these variables in your `~/.zshrc` **before** sourcing the plugin:
 
@@ -83,7 +96,7 @@ ZSH_LISTVIEW_STYLE_SELECTED="fg=cyan,bold"
 ZSH_LISTVIEW_STYLE_MATCH="fg=yellow,bold"
 ```
 
-## Keybindings
+## ⌨️ Keybindings
 
 - `↓` (Down Arrow): Cycle forward through suggestions.
 - `↑` (Up Arrow): Cycle backward through suggestions.
@@ -93,6 +106,6 @@ ZSH_LISTVIEW_STYLE_MATCH="fg=yellow,bold"
 - `Shift+Delete` / `Ctrl+Delete` / `Ctrl+X Ctrl+D`: Force-remove the currently selected suggestion from history regardless of cursor position.
 - `Enter`: Execute currently selected suggestion.
 
-## License
+## 📄 License
 
 [MIT](LICENSE)
